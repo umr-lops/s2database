@@ -110,3 +110,22 @@ def test_fetch_day_against_catalogue_count():
     assert raw["Name"].nunique() == dm.count_products(
         datetime.datetime(2024, 11, 5), datetime.datetime(2024, 11, 6), "S2MSI2A"
     )
+
+
+def test_main_retries_failed_days(tmp_path, monkeypatch):
+    calls = []
+
+    def fake_process_day(day, *a, **k):
+        calls.append(day)
+        return -1 if len(calls) == 1 else 7
+
+    monkeypatch.setattr(dm, "process_day", fake_process_day)
+    argv = ["--start-date", "2024-11-05", "--stop-date", "2024-11-05"]
+    argv += ["--outputdir", str(tmp_path), "--retry-pause", "0"]
+    assert dm.main(argv) == 0
+    assert calls == [datetime.date(2024, 11, 5)] * 2
+
+    calls.clear()
+    monkeypatch.setattr(dm, "process_day", lambda *a, **k: calls.append(1) or -1)
+    assert dm.main(argv + ["--retries", "1"]) == 1
+    assert len(calls) == 2

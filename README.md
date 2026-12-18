@@ -26,6 +26,8 @@ s2db-daily-metadata --start-date 2024-10-29 --stop-date 2024-12-19 --outputdir .
   at 10 000 rows), then checked against the catalogue count (`$count`): a day with
   missing products is not written and is reported as failed, so a rerun completes it.
 - About 22 000 to 25 000 products and 4.5 MB per day, 30 s per day.
+- Failed days (e.g. CDSE `429 Too Many Requests`) are retried after a pause
+  (`--retries`, `--retry-pause`); keep `--max-workers` low (default 2).
 
 ## Columns
 

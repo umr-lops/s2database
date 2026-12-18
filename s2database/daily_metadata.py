@@ -15,6 +15,7 @@ import datetime
 import json
 import logging
 import sys
+import time
 from collections import defaultdict
 from collections.abc import Sequence
 from concurrent.futures import ThreadPoolExecutor
@@ -226,7 +227,7 @@ def fetch_day(
     day: datetime.date,
     product_types: Sequence[str] = DEFAULT_PRODUCT_TYPES,
     slice_hours: int = DEFAULT_SLICE_HOURS,
-    max_workers: int = 4,
+    max_workers: int = 2,
 ) -> pd.DataFrame:
     """
     Fetch the raw OData rows of one day, checked against the catalogue counts.
@@ -293,7 +294,7 @@ def process_day(
     product_types: Sequence[str] = DEFAULT_PRODUCT_TYPES,
     overwrite: bool = False,
     slice_hours: int = DEFAULT_SLICE_HOURS,
-    max_workers: int = 4,
+    max_workers: int = 2,
     compute_sea_percent: bool = True,
 ) -> int:
     """
@@ -346,7 +347,19 @@ def parse_args(argv=None) -> argparse.Namespace:
         help="Hours per OData query",
     )
     parser.add_argument(
-        "--max-workers", type=int, default=4, help="Parallel OData queries"
+        "--max-workers", type=int, default=2, help="Parallel OData queries"
+    )
+    parser.add_argument(
+        "--retries",
+        type=int,
+        default=2,
+        help="Passes over the failed days (e.g. CDSE 429 rate limiting)",
+    )
+    parser.add_argument(
+        "--retry-pause",
+        type=float,
+        default=300,
+        help="Seconds to wait before each pass over the failed days",
     )
     parser.add_argument(
         "--no-sea-percent", action="store_true", help="Do not compute sea_percent"
@@ -375,16 +388,29 @@ def main(argv=None) -> int:
         raise SystemExit("start-date must not be after stop-date")
     days = [start + datetime.timedelta(days=i) for i in range((stop - start).days + 1)]
     results = {}
-    for day in tqdm(days, unit="day"):
-        results[day] = process_day(
-            day,
-            Path(args.outputdir),
-            product_types=args.product_types,
-            overwrite=args.overwrite,
-            slice_hours=args.slice_hours,
-            max_workers=args.max_workers,
-            compute_sea_percent=not args.no_sea_percent,
-        )
+    todo = days
+    for attempt in range(args.retries + 1):
+        if attempt:
+            logger.warning(
+                "pass %d over %d failed days in %.0f s",
+                attempt,
+                len(todo),
+                args.retry_pause,
+            )
+            time.sleep(args.retry_pause)
+        for day in tqdm(todo, unit="day"):
+            results[day] = process_day(
+                day,
+                Path(args.outputdir),
+                product_types=args.product_types,
+                overwrite=args.overwrite,
+                slice_hours=args.slice_hours,
+                max_workers=args.max_workers,
+                compute_sea_percent=not args.no_sea_percent,
+            )
+        todo = [d for d in todo if results[d] == -1]
+        if not todo:
+            break
     failed = [d for d, n in results.items() if n == -1]
     logger.info(
         "days: %d written, %d skipped, %d failed, %d products",
