@@ -1,0 +1,59 @@
+[project]
+name = "s2database"
+description = "Daily Sentinel-2 metadata database (GeoParquet) from the Copernicus Data Space catalogue, built on cdsodatacli"
+readme = "README.md"
+authors = [{ name = "Antoine Grouazel" }]
+license = { text = "MIT" }
+requires-python = ">=3.11"
+keywords = ["sentinel-2", "copernicus-data-space", "odata", "parquet"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+]
+dependencies = [
+  "cdsodatacli",
+  "cartopy",
+  "geopandas>=1.0",
+  "numpy",
+  "pandas>=2.1",
+  "pyarrow>=15",
+  "requests",
+  "shapely>=2.0",
+  "tqdm",
+]
+dynamic = ["version"]
+
+[project.optional-dependencies]
+dev = ["pre-commit", "pytest", "ruff"]
+
+[project.urls]
+repository = "https://github.com/umr-lops/s2database"
+
+[project.scripts]
+s2db-daily-metadata = "s2database.daily_metadata:main"
+s2db-listing = "s2database.listing:main"
+
+[build-system]
+requires = ["setuptools>=64.0", "setuptools-scm"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["s2database"]
+
+[tool.setuptools_scm]
+fallback_version = "0.0.0"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+addopts = "--doctest-modules"
+testpaths = ["tests", "s2database"]
+markers = ["network: needs access to the CDSE catalogue"]

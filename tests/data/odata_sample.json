@@ -1,0 +1,1020 @@
+{
+  "@odata.context": "$metadata#Products(Attributes())",
+  "value": [
+    {
+      "@odata.mediaContentType": "application/octet-stream",
+      "Id": "00562edb-9c2e-488d-93c8-e2292406e18a",
+      "Name": "S2B_MSIL1C_20241105T100109_N0511_R122_T33UYS_20241105T115945.SAFE",
+      "ContentType": "application/octet-stream",
+      "ContentLength": 472266230,
+      "OriginDate": "2024-11-05T12:54:43.000000Z",
+      "PublicationDate": "2024-11-05T13:03:56.323752Z",
+      "ModificationDate": "2026-05-16T07:49:27.590879Z",
+      "Online": true,
+      "EvictionDate": "9999-12-31T23:59:59.999999Z",
+      "S3Path": "/eodata/Sentinel-2/MSI/L1C/2024/11/05/S2B_MSIL1C_20241105T100109_N0511_R122_T33UYS_20241105T115945.SAFE",
+      "Checksum": [
+        {
+          "Value": "d37103d6e9377792041228b6c9c75060",
+          "Algorithm": "MD5",
+          "ChecksumDate": "2026-05-16T07:49:26.365013Z"
+        },
+        {
+          "Value": "14ca027ea4da69fc30714c67d3784df2706274571f7914678c1c8134af91e5f8",
+          "Algorithm": "BLAKE3",
+          "ChecksumDate": "2026-05-16T07:49:27.098993Z"
+        }
+      ],
+      "ContentDate": {
+        "Start": "2024-11-05T10:01:09.024000Z",
+        "End": "2024-11-05T10:01:09.024000Z"
+      },
+      "Footprint": "geography'SRID=4326;POLYGON ((18.944963979841827 51.38242879660905, 17.87571728860333 51.41589769639834, 17.815510113566976 50.429726614086306, 18.453443218070817 50.41003387878853, 18.463357888491128 50.429986542080734, 18.535546305995048 50.57429080354344, 18.60777197729081 50.71858364279372, 18.659297547760428 50.82082591553236, 18.67985967325769 50.86178806339713, 18.709417377975427 50.92022040568711, 18.753092209244976 51.00679653811028, 18.825915622010264 51.15088337267208, 18.879831756325423 51.25583923778328, 18.8993140337726 51.29394683730904, 18.944963979841827 51.38242879660905))'",
+      "GeoFootprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [18.944963979841827, 51.38242879660905],
+            [17.87571728860333, 51.41589769639834],
+            [17.815510113566976, 50.429726614086306],
+            [18.453443218070817, 50.41003387878853],
+            [18.463357888491128, 50.429986542080734],
+            [18.535546305995048, 50.57429080354344],
+            [18.60777197729081, 50.71858364279372],
+            [18.659297547760428, 50.82082591553236],
+            [18.67985967325769, 50.86178806339713],
+            [18.709417377975427, 50.92022040568711],
+            [18.753092209244976, 51.00679653811028],
+            [18.825915622010264, 51.15088337267208],
+            [18.879831756325423, 51.25583923778328],
+            [18.8993140337726, 51.29394683730904],
+            [18.944963979841827, 51.38242879660905]
+          ]
+        ]
+      },
+      "Attributes": [
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "origin",
+          "Value": "ESA",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "tileId",
+          "Value": "33UYS",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.DoubleAttribute",
+          "Name": "cloudCover",
+          "Value": 44.286303494604,
+          "ValueType": "Double"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "datastripId",
+          "Value": "S2B_OPER_MSI_L1C_DS_2BPS_20241105T115945_S20241105T100527_N05.11",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.IntegerAttribute",
+          "Name": "orbitNumber",
+          "Value": 40045,
+          "ValueType": "Integer"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "sourceProduct",
+          "Value": "S2B_OPER_MSI_L1C_TL_2BPS_20241105T115945_A040045_T33UYS_N05.11,S2B_OPER_MSI_L1C_DS_2BPS_20241105T115945_S20241105T100527_N05.11,S2B_OPER_MSI_L1C_TC_2BPS_20241105T115945_A040045_T33UYS_N05.11.jp2",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.DateTimeOffsetAttribute",
+          "Name": "processingDate",
+          "Value": "2024-11-05T11:59:45.000000Z",
+          "ValueType": "DateTimeOffset"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "productGroupId",
+          "Value": "GS2B_20241105T100109_040045_N05.11",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "operationalMode",
+          "Value": "INS-NOBS",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "processingLevel",
+          "Value": "S2MSI1C",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "processorVersion",
+          "Value": "05.11",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "granuleIdentifier",
+          "Value": "S2B_OPER_MSI_L1C_TL_2BPS_20241105T115945_A040045_T33UYS_N05.11",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "platformShortName",
+          "Value": "SENTINEL-2",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "instrumentShortName",
+          "Value": "MSI",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.IntegerAttribute",
+          "Name": "relativeOrbitNumber",
+          "Value": 122,
+          "ValueType": "Integer"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "sourceProductOriginDate",
+          "Value": "2024-11-05T12:54:43Z,2024-11-05T12:41:39Z,2024-11-05T12:54:24Z",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "platformSerialIdentifier",
+          "Value": "B",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "productType",
+          "Value": "S2MSI1C",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.DateTimeOffsetAttribute",
+          "Name": "beginningDateTime",
+          "Value": "2024-11-05T10:01:09.024000Z",
+          "ValueType": "DateTimeOffset"
+        },
+        {
+          "@odata.type": "#OData.CSC.DateTimeOffsetAttribute",
+          "Name": "endingDateTime",
+          "Value": "2024-11-05T10:01:09.024000Z",
+          "ValueType": "DateTimeOffset"
+        }
+      ]
+    },
+    {
+      "@odata.mediaContentType": "application/octet-stream",
+      "Id": "00624b3b-341d-4b88-b143-1614c7a8f3fb",
+      "Name": "S2B_MSIL1C_20241105T100109_N0511_R122_T34VDR_20241105T105216.SAFE",
+      "ContentType": "application/octet-stream",
+      "ContentLength": 52709060,
+      "OriginDate": "2024-11-05T11:28:17.000000Z",
+      "PublicationDate": "2024-11-05T11:43:21.818753Z",
+      "ModificationDate": "2026-05-16T07:49:31.613196Z",
+      "Online": true,
+      "EvictionDate": "9999-12-31T23:59:59.999999Z",
+      "S3Path": "/eodata/Sentinel-2/MSI/L1C/2024/11/05/S2B_MSIL1C_20241105T100109_N0511_R122_T34VDR_20241105T105216.SAFE",
+      "Checksum": [
+        {
+          "Value": "fca4f72690f408f8bd7817779b42f725",
+          "Algorithm": "MD5",
+          "ChecksumDate": "2026-05-16T07:49:31.193717Z"
+        },
+        {
+          "Value": "54c17ff9777acaa1e00561ad7ba340dbbbab3bf2e8f901e0170438fcf0bb4889",
+          "Algorithm": "BLAKE3",
+          "ChecksumDate": "2026-05-16T07:49:31.313293Z"
+        }
+      ],
+      "ContentDate": {
+        "Start": "2024-11-05T10:01:09.024000Z",
+        "End": "2024-11-05T10:01:09.024000Z"
+      },
+      "Footprint": "geography'SRID=4326;POLYGON ((20.78356189346502 63.0390302462462, 21.192960161942107 63.04161051899223, 21.196819625142098 63.60301711260306, 21.10429362468333 63.479101763174334, 20.999160253947974 63.33649079431749, 20.8954984160194 63.19380350855912, 20.792199320052863 63.051165006477135, 20.78356189346502 63.0390302462462))'",
+      "GeoFootprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [20.78356189346502, 63.0390302462462],
+            [21.192960161942107, 63.04161051899223],
+            [21.196819625142098, 63.60301711260306],
+            [21.10429362468333, 63.479101763174334],
+            [20.999160253947974, 63.33649079431749],
+            [20.8954984160194, 63.19380350855912],
+            [20.792199320052863, 63.051165006477135],
+            [20.78356189346502, 63.0390302462462]
+          ]
+        ]
+      },
+      "Attributes": [
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "origin",
+          "Value": "ESA",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "tileId",
+          "Value": "34VDR",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.DoubleAttribute",
+          "Name": "cloudCover",
+          "Value": 46.750474245703,
+          "ValueType": "Double"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "datastripId",
+          "Value": "S2B_OPER_MSI_L1C_DS_2BPS_20241105T105216_S20241105T100111_N05.11",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.IntegerAttribute",
+          "Name": "orbitNumber",
+          "Value": 40045,
+          "ValueType": "Integer"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "sourceProduct",
+          "Value": "S2B_OPER_MSI_L1C_TL_2BPS_20241105T105216_A040045_T34VDR_N05.11,S2B_OPER_MSI_L1C_DS_2BPS_20241105T105216_S20241105T100111_N05.11,S2B_OPER_MSI_L1C_TC_2BPS_20241105T105216_A040045_T34VDR_N05.11.jp2",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.DateTimeOffsetAttribute",
+          "Name": "processingDate",
+          "Value": "2024-11-05T10:52:16.000000Z",
+          "ValueType": "DateTimeOffset"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "productGroupId",
+          "Value": "GS2B_20241105T100109_040045_N05.11",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "operationalMode",
+          "Value": "INS-NOBS",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "processingLevel",
+          "Value": "S2MSI1C",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "processorVersion",
+          "Value": "05.11",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "granuleIdentifier",
+          "Value": "S2B_OPER_MSI_L1C_TL_2BPS_20241105T105216_A040045_T34VDR_N05.11",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "platformShortName",
+          "Value": "SENTINEL-2",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "instrumentShortName",
+          "Value": "MSI",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.IntegerAttribute",
+          "Name": "relativeOrbitNumber",
+          "Value": 122,
+          "ValueType": "Integer"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "sourceProductOriginDate",
+          "Value": "2024-11-05T11:28:17Z,2024-11-05T11:09:47Z,2024-11-05T11:28:07Z",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "platformSerialIdentifier",
+          "Value": "B",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "productType",
+          "Value": "S2MSI1C",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.DateTimeOffsetAttribute",
+          "Name": "beginningDateTime",
+          "Value": "2024-11-05T10:01:09.024000Z",
+          "ValueType": "DateTimeOffset"
+        },
+        {
+          "@odata.type": "#OData.CSC.DateTimeOffsetAttribute",
+          "Name": "endingDateTime",
+          "Value": "2024-11-05T10:01:09.024000Z",
+          "ValueType": "DateTimeOffset"
+        }
+      ]
+    },
+    {
+      "@odata.mediaContentType": "application/octet-stream",
+      "Id": "0289415d-ad66-40f1-b017-97ecdf355ed2",
+      "Name": "S2B_MSIL1C_20241105T100109_N0511_R122_T31PHT_20241105T115945.SAFE",
+      "ContentType": "application/octet-stream",
+      "ContentLength": 857541265,
+      "OriginDate": "2024-11-05T12:59:16.000000Z",
+      "PublicationDate": "2024-11-05T13:08:01.810953Z",
+      "ModificationDate": "2026-05-16T07:50:15.163771Z",
+      "Online": true,
+      "EvictionDate": "9999-12-31T23:59:59.999999Z",
+      "S3Path": "/eodata/Sentinel-2/MSI/L1C/2024/11/05/S2B_MSIL1C_20241105T100109_N0511_R122_T31PHT_20241105T115945.SAFE",
+      "Checksum": [
+        {
+          "Value": "5ba5a18ee113b756f629efe9955eea92",
+          "Algorithm": "MD5",
+          "ChecksumDate": "2026-05-16T07:50:12.838010Z"
+        },
+        {
+          "Value": "de161ab770290042af13ac82fc6977176e407da6f8dbc6e91c086274a440e523",
+          "Algorithm": "BLAKE3",
+          "ChecksumDate": "2026-05-16T07:50:14.271937Z"
+        }
+      ],
+      "ContentDate": {
+        "Start": "2024-11-05T10:01:09.024000Z",
+        "End": "2024-11-05T10:01:09.024000Z"
+      },
+      "Footprint": "geography'SRID=4326;POLYGON ((5.806509943824993 16.262223406368573, 5.792904868221448 15.270756596577396, 6.813770144375173 15.25569762944089, 6.832322524033039 16.246135896378917, 5.806509943824993 16.262223406368573))'",
+      "GeoFootprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [5.806509943824993, 16.262223406368573],
+            [5.792904868221448, 15.270756596577396],
+            [6.813770144375173, 15.25569762944089],
+            [6.832322524033039, 16.246135896378917],
+            [5.806509943824993, 16.262223406368573]
+          ]
+        ]
+      },
+      "Attributes": [
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "origin",
+          "Value": "ESA",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "tileId",
+          "Value": "31PHT",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.DoubleAttribute",
+          "Name": "cloudCover",
+          "Value": 0.0,
+          "ValueType": "Double"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "datastripId",
+          "Value": "S2B_OPER_MSI_L1C_DS_2BPS_20241105T115945_S20241105T100527_N05.11",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.IntegerAttribute",
+          "Name": "orbitNumber",
+          "Value": 40045,
+          "ValueType": "Integer"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "sourceProduct",
+          "Value": "S2B_OPER_MSI_L1C_TL_2BPS_20241105T115945_A040045_T31PHT_N05.11,S2B_OPER_MSI_L1C_DS_2BPS_20241105T115945_S20241105T100527_N05.11,S2B_OPER_MSI_L1C_TC_2BPS_20241105T115945_A040045_T31PHT_N05.11.jp2",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.DateTimeOffsetAttribute",
+          "Name": "processingDate",
+          "Value": "2024-11-05T11:59:45.000000Z",
+          "ValueType": "DateTimeOffset"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "productGroupId",
+          "Value": "GS2B_20241105T100109_040045_N05.11",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "operationalMode",
+          "Value": "INS-NOBS",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "processingLevel",
+          "Value": "S2MSI1C",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "processorVersion",
+          "Value": "05.11",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "granuleIdentifier",
+          "Value": "S2B_OPER_MSI_L1C_TL_2BPS_20241105T115945_A040045_T31PHT_N05.11",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "platformShortName",
+          "Value": "SENTINEL-2",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "instrumentShortName",
+          "Value": "MSI",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.IntegerAttribute",
+          "Name": "relativeOrbitNumber",
+          "Value": 122,
+          "ValueType": "Integer"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "sourceProductOriginDate",
+          "Value": "2024-11-05T12:59:12Z,2024-11-05T12:41:39Z,2024-11-05T12:59:16Z",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "platformSerialIdentifier",
+          "Value": "B",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "productType",
+          "Value": "S2MSI1C",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.DateTimeOffsetAttribute",
+          "Name": "beginningDateTime",
+          "Value": "2024-11-05T10:01:09.024000Z",
+          "ValueType": "DateTimeOffset"
+        },
+        {
+          "@odata.type": "#OData.CSC.DateTimeOffsetAttribute",
+          "Name": "endingDateTime",
+          "Value": "2024-11-05T10:01:09.024000Z",
+          "ValueType": "DateTimeOffset"
+        }
+      ]
+    },
+    {
+      "@odata.mediaContentType": "application/octet-stream",
+      "Id": "00d461b3-4c2e-4e9f-a27e-ed201df97ecc",
+      "Name": "S2B_MSIL2A_20241105T100109_N0511_R122_T32PKU_20241105T124136.SAFE",
+      "ContentType": "application/octet-stream",
+      "ContentLength": 186615538,
+      "OriginDate": "2024-11-05T13:35:12.000000Z",
+      "PublicationDate": "2024-11-05T13:42:11.703943Z",
+      "ModificationDate": "2026-05-28T21:31:37.377107Z",
+      "Online": true,
+      "EvictionDate": "9999-12-31T23:59:59.999999Z",
+      "S3Path": "/eodata/Sentinel-2/MSI/L2A/2024/11/05/S2B_MSIL2A_20241105T100109_N0511_R122_T32PKU_20241105T124136.SAFE",
+      "Checksum": [
+        {
+          "Value": "07ffe25e02d9c02bdd76b93c099ab68c",
+          "Algorithm": "MD5",
+          "ChecksumDate": "2026-05-28T21:31:35.771260Z"
+        },
+        {
+          "Value": "16139528a4818391ea184a41575a4ebea2be6a51cd10f9582842fba6bbcd0717",
+          "Algorithm": "BLAKE3",
+          "ChecksumDate": "2026-05-28T21:31:36.153464Z"
+        }
+      ],
+      "ContentDate": {
+        "Start": "2024-11-05T10:01:09.024000Z",
+        "End": "2024-11-05T10:01:09.024000Z"
+      },
+      "Footprint": "geography'SRID=4326;POLYGON ((6.485901935646353 12.652321609956587, 6.238135437827537 12.6502211425548, 6.248355518428711 11.658424625615742, 6.254969546788199 11.658476367595343, 6.278508245944108 11.760421975571187, 6.312961525475675 11.908803693169885, 6.347396663697686 12.057223478194004, 6.381706717220541 12.205678945067978, 6.416396584208774 12.3540087552678, 6.450876344066587 12.502464088520655, 6.485570083165477 12.65090448122924, 6.485901935646353 12.652321609956587))'",
+      "GeoFootprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [6.485901935646353, 12.652321609956587],
+            [6.238135437827537, 12.6502211425548],
+            [6.248355518428711, 11.658424625615742],
+            [6.254969546788199, 11.658476367595343],
+            [6.278508245944108, 11.760421975571187],
+            [6.312961525475675, 11.908803693169885],
+            [6.347396663697686, 12.057223478194004],
+            [6.381706717220541, 12.205678945067978],
+            [6.416396584208774, 12.3540087552678],
+            [6.450876344066587, 12.502464088520655],
+            [6.485570083165477, 12.65090448122924],
+            [6.485901935646353, 12.652321609956587]
+          ]
+        ]
+      },
+      "Attributes": [
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "origin",
+          "Value": "ESA",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "tileId",
+          "Value": "32PKU",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.DoubleAttribute",
+          "Name": "cloudCover",
+          "Value": 0.001559,
+          "ValueType": "Double"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "datastripId",
+          "Value": "S2B_OPER_MSI_L2A_DS_2BPS_20241105T124136_S20241105T100527_N05.11",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.IntegerAttribute",
+          "Name": "orbitNumber",
+          "Value": 40045,
+          "ValueType": "Integer"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "sourceProduct",
+          "Value": "S2B_OPER_MSI_L2A_TL_2BPS_20241105T124136_A040045_T32PKU_N05.11,S2B_OPER_MSI_L2A_DS_2BPS_20241105T124136_S20241105T100527_N05.11",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.DateTimeOffsetAttribute",
+          "Name": "processingDate",
+          "Value": "2024-11-05T12:41:36.000000Z",
+          "ValueType": "DateTimeOffset"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "productGroupId",
+          "Value": "GS2B_20241105T100109_040045_N05.11",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "operationalMode",
+          "Value": "INS-NOBS",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "processingLevel",
+          "Value": "S2MSI2A",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "processorVersion",
+          "Value": "05.11",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "granuleIdentifier",
+          "Value": "S2B_OPER_MSI_L2A_TL_2BPS_20241105T124136_A040045_T32PKU_N05.11",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "platformShortName",
+          "Value": "SENTINEL-2",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "instrumentShortName",
+          "Value": "MSI",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.IntegerAttribute",
+          "Name": "relativeOrbitNumber",
+          "Value": 122,
+          "ValueType": "Integer"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "sourceProductOriginDate",
+          "Value": "2024-11-05T13:35:12Z,2024-11-05T12:42:15Z",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "platformSerialIdentifier",
+          "Value": "B",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "productType",
+          "Value": "S2MSI2A",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.DateTimeOffsetAttribute",
+          "Name": "beginningDateTime",
+          "Value": "2024-11-05T10:01:09.024000Z",
+          "ValueType": "DateTimeOffset"
+        },
+        {
+          "@odata.type": "#OData.CSC.DateTimeOffsetAttribute",
+          "Name": "endingDateTime",
+          "Value": "2024-11-05T10:01:09.024000Z",
+          "ValueType": "DateTimeOffset"
+        }
+      ]
+    },
+    {
+      "@odata.mediaContentType": "application/octet-stream",
+      "Id": "00fd7f72-b237-4425-bc77-5b2e883fd975",
+      "Name": "S2B_MSIL2A_20241105T100109_N0511_R122_T35WNP_20241105T111000.SAFE",
+      "ContentType": "application/octet-stream",
+      "ContentLength": 877205075,
+      "OriginDate": "2024-11-05T12:27:26.000000Z",
+      "PublicationDate": "2024-11-05T12:39:54.742423Z",
+      "ModificationDate": "2026-05-28T21:31:27.478463Z",
+      "Online": true,
+      "EvictionDate": "9999-12-31T23:59:59.999999Z",
+      "S3Path": "/eodata/Sentinel-2/MSI/L2A/2024/11/05/S2B_MSIL2A_20241105T100109_N0511_R122_T35WNP_20241105T111000.SAFE",
+      "Checksum": [
+        {
+          "Value": "893fb629b80433e743df10de1a3a8f12",
+          "Algorithm": "MD5",
+          "ChecksumDate": "2026-05-28T21:31:25.621779Z"
+        },
+        {
+          "Value": "68733891eeb44a6cdc429d7eed8143b6afbfcde9d91ccc33630173f6bc869467",
+          "Algorithm": "BLAKE3",
+          "ChecksumDate": "2026-05-28T21:31:26.991384Z"
+        }
+      ],
+      "ContentDate": {
+        "Start": "2024-11-05T10:01:09.024000Z",
+        "End": "2024-11-05T10:01:09.024000Z"
+      },
+      "Footprint": "geography'SRID=4326;POLYGON ((26.99954654089397 66.71886032884966, 26.99956388198761 65.73380757366668, 29.39257760607025 65.71505897034403, 29.48759497778542 66.69922124600392, 26.99954654089397 66.71886032884966))'",
+      "GeoFootprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [26.99954654089397, 66.71886032884966],
+            [26.99956388198761, 65.73380757366668],
+            [29.39257760607025, 65.71505897034403],
+            [29.48759497778542, 66.69922124600392],
+            [26.99954654089397, 66.71886032884966]
+          ]
+        ]
+      },
+      "Attributes": [
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "origin",
+          "Value": "ESA",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "tileId",
+          "Value": "35WNP",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.DoubleAttribute",
+          "Name": "cloudCover",
+          "Value": 97.294939,
+          "ValueType": "Double"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "datastripId",
+          "Value": "S2B_OPER_MSI_L2A_DS_2BPS_20241105T111000_S20241105T100111_N05.11",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.IntegerAttribute",
+          "Name": "orbitNumber",
+          "Value": 40045,
+          "ValueType": "Integer"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "sourceProduct",
+          "Value": "S2B_OPER_MSI_L2A_TL_2BPS_20241105T111000_A040045_T35WNP_N05.11,S2B_OPER_MSI_L2A_DS_2BPS_20241105T111000_S20241105T100111_N05.11",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.DateTimeOffsetAttribute",
+          "Name": "processingDate",
+          "Value": "2024-11-05T11:10:00.000000Z",
+          "ValueType": "DateTimeOffset"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "productGroupId",
+          "Value": "GS2B_20241105T100109_040045_N05.11",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "operationalMode",
+          "Value": "INS-NOBS",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "processingLevel",
+          "Value": "S2MSI2A",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "processorVersion",
+          "Value": "05.11",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "granuleIdentifier",
+          "Value": "S2B_OPER_MSI_L2A_TL_2BPS_20241105T111000_A040045_T35WNP_N05.11",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "platformShortName",
+          "Value": "SENTINEL-2",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "instrumentShortName",
+          "Value": "MSI",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.IntegerAttribute",
+          "Name": "relativeOrbitNumber",
+          "Value": 122,
+          "ValueType": "Integer"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "sourceProductOriginDate",
+          "Value": "2024-11-05T12:27:26Z,2024-11-05T11:10:31Z",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "platformSerialIdentifier",
+          "Value": "B",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "productType",
+          "Value": "S2MSI2A",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.DateTimeOffsetAttribute",
+          "Name": "beginningDateTime",
+          "Value": "2024-11-05T10:01:09.024000Z",
+          "ValueType": "DateTimeOffset"
+        },
+        {
+          "@odata.type": "#OData.CSC.DateTimeOffsetAttribute",
+          "Name": "endingDateTime",
+          "Value": "2024-11-05T10:01:09.024000Z",
+          "ValueType": "DateTimeOffset"
+        }
+      ]
+    },
+    {
+      "@odata.mediaContentType": "application/octet-stream",
+      "Id": "00562edb-9c2e-488d-93c8-e2292406e18a",
+      "Name": "S2B_MSIL1C_20241105T100109_N0511_R122_T33UYS_20241105T115945.SAFE",
+      "ContentType": "application/octet-stream",
+      "ContentLength": 472266230,
+      "OriginDate": "2024-11-05T12:54:43.000000Z",
+      "PublicationDate": "2024-11-05T13:03:56.323752Z",
+      "ModificationDate": "2020-01-01T00:00:00Z",
+      "Online": true,
+      "EvictionDate": "9999-12-31T23:59:59.999999Z",
+      "S3Path": "/eodata/Sentinel-2/MSI/L1C/2024/11/05/S2B_MSIL1C_20241105T100109_N0511_R122_T33UYS_20241105T115945.SAFE",
+      "Checksum": [
+        {
+          "Value": "d37103d6e9377792041228b6c9c75060",
+          "Algorithm": "MD5",
+          "ChecksumDate": "2026-05-16T07:49:26.365013Z"
+        },
+        {
+          "Value": "14ca027ea4da69fc30714c67d3784df2706274571f7914678c1c8134af91e5f8",
+          "Algorithm": "BLAKE3",
+          "ChecksumDate": "2026-05-16T07:49:27.098993Z"
+        }
+      ],
+      "ContentDate": {
+        "Start": "2024-11-05T10:01:09.024000Z",
+        "End": "2024-11-05T10:01:09.024000Z"
+      },
+      "Footprint": "geography'SRID=4326;POLYGON ((18.944963979841827 51.38242879660905, 17.87571728860333 51.41589769639834, 17.815510113566976 50.429726614086306, 18.453443218070817 50.41003387878853, 18.463357888491128 50.429986542080734, 18.535546305995048 50.57429080354344, 18.60777197729081 50.71858364279372, 18.659297547760428 50.82082591553236, 18.67985967325769 50.86178806339713, 18.709417377975427 50.92022040568711, 18.753092209244976 51.00679653811028, 18.825915622010264 51.15088337267208, 18.879831756325423 51.25583923778328, 18.8993140337726 51.29394683730904, 18.944963979841827 51.38242879660905))'",
+      "GeoFootprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [18.944963979841827, 51.38242879660905],
+            [17.87571728860333, 51.41589769639834],
+            [17.815510113566976, 50.429726614086306],
+            [18.453443218070817, 50.41003387878853],
+            [18.463357888491128, 50.429986542080734],
+            [18.535546305995048, 50.57429080354344],
+            [18.60777197729081, 50.71858364279372],
+            [18.659297547760428, 50.82082591553236],
+            [18.67985967325769, 50.86178806339713],
+            [18.709417377975427, 50.92022040568711],
+            [18.753092209244976, 51.00679653811028],
+            [18.825915622010264, 51.15088337267208],
+            [18.879831756325423, 51.25583923778328],
+            [18.8993140337726, 51.29394683730904],
+            [18.944963979841827, 51.38242879660905]
+          ]
+        ]
+      },
+      "Attributes": [
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "origin",
+          "Value": "ESA",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "tileId",
+          "Value": "33UYS",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.DoubleAttribute",
+          "Name": "cloudCover",
+          "Value": 44.286303494604,
+          "ValueType": "Double"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "datastripId",
+          "Value": "S2B_OPER_MSI_L1C_DS_2BPS_20241105T115945_S20241105T100527_N05.11",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.IntegerAttribute",
+          "Name": "orbitNumber",
+          "Value": 40045,
+          "ValueType": "Integer"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "sourceProduct",
+          "Value": "S2B_OPER_MSI_L1C_TL_2BPS_20241105T115945_A040045_T33UYS_N05.11,S2B_OPER_MSI_L1C_DS_2BPS_20241105T115945_S20241105T100527_N05.11,S2B_OPER_MSI_L1C_TC_2BPS_20241105T115945_A040045_T33UYS_N05.11.jp2",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.DateTimeOffsetAttribute",
+          "Name": "processingDate",
+          "Value": "2024-11-05T11:59:45.000000Z",
+          "ValueType": "DateTimeOffset"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "productGroupId",
+          "Value": "GS2B_20241105T100109_040045_N05.11",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "operationalMode",
+          "Value": "INS-NOBS",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "processingLevel",
+          "Value": "S2MSI1C",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "processorVersion",
+          "Value": "05.11",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "granuleIdentifier",
+          "Value": "S2B_OPER_MSI_L1C_TL_2BPS_20241105T115945_A040045_T33UYS_N05.11",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "platformShortName",
+          "Value": "SENTINEL-2",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "instrumentShortName",
+          "Value": "MSI",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.IntegerAttribute",
+          "Name": "relativeOrbitNumber",
+          "Value": 122,
+          "ValueType": "Integer"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "sourceProductOriginDate",
+          "Value": "2024-11-05T12:54:43Z,2024-11-05T12:41:39Z,2024-11-05T12:54:24Z",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "platformSerialIdentifier",
+          "Value": "B",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.StringAttribute",
+          "Name": "productType",
+          "Value": "S2MSI1C",
+          "ValueType": "String"
+        },
+        {
+          "@odata.type": "#OData.CSC.DateTimeOffsetAttribute",
+          "Name": "beginningDateTime",
+          "Value": "2024-11-05T10:01:09.024000Z",
+          "ValueType": "DateTimeOffset"
+        },
+        {
+          "@odata.type": "#OData.CSC.DateTimeOffsetAttribute",
+          "Name": "endingDateTime",
+          "Value": "2024-11-05T10:01:09.024000Z",
+          "ValueType": "DateTimeOffset"
+        }
+      ]
+    }
+  ],
+  "@odata.nextLink": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24filter=Collection%2FName+eq+%27SENTINEL-2%27+and+ContentDate%2FStart+ge+2024-11-05T10%3A00%3A00.000000Z+and+ContentDate%2FStart+lt+2024-11-05T10%3A05%3A00.000000Z+and+Attributes%2FOData.CSC.StringAttribute%2Fany%28att%3Aatt%2FName+eq+%27productType%27+and+att%2FOData.CSC.StringAttribute%2FValue+eq+%27S2MSI1C%27%29&%24top=3&%24expand=Attributes&%24orderby=Id&%24skip=3"
+}
